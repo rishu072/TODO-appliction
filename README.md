@@ -4,7 +4,7 @@ A simple, responsive, and user-friendly To-Do List web application built using *
 
 ## 🚀 Live Demo
 
-**[View Live Application](https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/)**
+**[View Live Application](https://rishu072.github.io/TODO-appliction/)**
 
 ## ✨ Features
 
@@ -71,9 +71,7 @@ The main objective of this project is to practice fundamental frontend developme
 
 ## 👨‍💻 Author
 
-**Your Name**
-
-- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+**Rishu**
 
 ---
 
